@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KoreaBeauty.tj — косметика, уход за лицом, телом и волосами с доставкой по Таджикистану.">
+  <meta name="keywords" content="корейская косметика Таджикистан, косметика Душанбе, косметика Худжанд, купить шампунь Таджикистан">
+  <title>KoreaBeauty.tj — красота начинается с ухода</title>
+  <style>
+    :root{--pink:#f7dce5;--rose:#b85d7b;--ink:#30252a;--muted:#766970;--cream:#fffafc;--gold:#b28a50}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
+    header{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #f1e5e9}
+    .wrap{max-width:1120px;margin:auto;padding:0 20px}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 0}
+    .logo{font-weight:800;letter-spacing:1px;font-size:23px}.logo span{color:var(--rose)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:14px}
+    button,.btn{border:0;border-radius:24px;padding:11px 17px;background:var(--rose);color:white;cursor:pointer;font-weight:700;text-decoration:none}
+    .lang{background:#f5edf0;color:var(--ink);padding:8px 12px}
+    .hero{padding:62px 0;background:linear-gradient(110deg,#fae8ee,#fff8f4)}
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}
+    .eyebrow{color:var(--rose);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:12px 0}
+    .hero p{color:var(--muted);font-size:17px;line-height:1.6;max-width:540px}
+    .hero-art{min-height:260px;border-radius:28px;background:radial-gradient(circle at 50% 38%,#fff 0 18%,transparent 19%),linear-gradient(145deg,#f0c8d5,#f8e8dc);display:grid;place-items:center;font-size:76px}
+    section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}
+    h2{font-size:30px;margin:0 0 7px}.sub{color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .cat{background:#fff;border:1px solid #f0e4e8;border-radius:18px;padding:22px;text-align:center;font-weight:700}
+    .cat b{display:block;font-size:30px;margin-bottom:10px}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid #f0e4e8;border-radius:18px;overflow:hidden}
+    .photo{height:180px;background:linear-gradient(135deg,#f9e8ed,#f6f0e9);display:grid;place-items:center;font-size:55px}
+    .info{padding:16px}.info h3{margin:0 0 8px;font-size:17px}.info p{margin:0 0 13px;color:var(--muted);font-size:13px;line-height:1.5}
+    .price-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-weight:800;color:var(--rose)}
+    .small{padding:9px 13px;font-size:12px}
+    .note{background:#fff;border:1px dashed #e5c5d1;border-radius:16px;padding:18px;color:var(--muted);line-height:1.6}
+    footer{background:#30252a;color:#fff;padding:30px 0}footer p{color:#e8dce1;margin:8px 0}
+    .cartbar{position:fixed;right:18px;bottom:18px;z-index:8;box-shadow:0 5px 20px #6b394533}
+    @media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero-art{min-height:180px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}nav{display:none}}
+    @media(max-width:480px){.products{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.top{padding:13px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="logo">KOREA<span>BEAUTY</span>.TJ</div>
+  <nav><a href="#catalog" data-ru="Каталог" data-tj="Каталог">Каталог</a><a href="#about" data-ru="О магазине" data-tj="Дар бораи мо">О магазине</a><a href="#delivery" data-ru="Доставка" data-tj="Расонидан">Доставка</a></nav>
+  <button class="lang" id="langBtn" onclick="toggleLang()">Тоҷикӣ</button>
+</div></header>
+<main>
+  <div class="hero"><div class="wrap hero-inner">
+    <div><div class="eyebrow" data-ru="Магазин красоты" data-tj="Мағозаи зебоӣ">Магазин красоты</div>
+      <h1 data-ru="Красота начинается с ухода" data-tj="Зебоӣ аз нигоҳубин оғоз мешавад">Красота начинается с ухода</h1>
+      <p data-ru="Косметика для лица, тела и волос. Выбирайте любимые средства — доставляем заказы по всему Таджикистану." data-tj="Косметика барои рӯй, бадан ва мӯй. Маҳсулоти дӯстдоштаатонро интихоб кунед — фармоишҳоро ба тамоми Тоҷикистон мерасонем.">Косметика для лица, тела и волос. Выбирайте любимые средства — доставляем заказы по всему Таджикистану.</p>
+      <a class="btn" href="#catalog" data-ru="Смотреть каталог" data-tj="Дидани каталог">Смотреть каталог</a>
+    </div><div class="hero-art" aria-label="Косметика">🧴🌸</div>
+  </div></div>
+  <section class="wrap"><div class="section-head"><div><h2 data-ru="Категории" data-tj="Категорияҳо">Категории</h2><p class="sub" data-ru="Всё необходимое для ежедневного ухода" data-tj="Ҳама чиз барои нигоҳубини ҳаррӯза">Всё необходимое для ежедневного ухода</p></div></div>
+    <div class="categories">
+      <div class="cat"><b>🇰🇷</b><span data-ru="Корейская косметика" data-tj="Косметикаи кореягӣ">Корейская косметика</span></div>
+      <div class="cat"><b>🫧</b><span data-ru="Уход за лицом" data-tj="Нигоҳубини рӯй">Уход за лицом</span></div>
+      <div class="cat"><b>🧴</b><span data-ru="Шампуни и волосы" data-tj="Шампун ва нигоҳубини мӯй">Шампуни и волосы</span></div>
+      <div class="cat"><b>🧼</b><span data-ru="Мыло и тело" data-tj="Собун ва нигоҳубини бадан">Мыло и тело</span></div>
+    </div>
+  </section>
+  <section class="wrap" id="catalog"><div class="section-head"><div><h2 data-ru="Популярные товары" data-tj="Маҳсулоти машҳур">Популярные товары</h2><p class="sub" data-ru="Примеры карточек — замените их своими товарами и ценами" data-tj="Намунаи маҳсулот — онҳоро бо мол ва нархи худ иваз кунед">Примеры карточек — замените их своими товарами и ценами</p></div></div>
+    <div class="products">
+      <article class="card"><div class="photo">🧴</div><div class="info"><h3 data-ru="Шампунь для волос" data-tj="Шампун барои мӯй">Шампунь для волос</h3><p data-ru="Добавьте описание, объём и бренд товара." data-tj="Тавсиф, ҳаҷм ва бренди маҳсулотро илова кунед.">Добавьте описание, объём и бренд товара.</p><div class="price-row"><span class="price">Цена: уточнить</span><button class="small" onclick="addToCart('Шампунь для волос') " data-ru="В корзину" data-tj="Ба сабад">В корзину</button></div></div></article>
+      <article class="card"><div class="photo">🫧</div><div class="info"><h3 data-ru="Пенка для умывания" data-tj="Кафк барои шустани рӯй">Пенка для умывания</h3><p data-ru="Добавьте описание, объём и бренд товара." data-tj="Тавсиф, ҳаҷм ва бренди маҳсулотро илова кунед.">Добавьте описание, объём и бренд товара.</p><div class="price-row"><span class="price">Цена: уточнить</span><button class="small" onclick="addToCart('Пенка для умывания')" data-ru="В корзину" data-tj="Ба сабад">В корзину</button></div></div></article>
+      <article class="card"><div class="photo">🧼</div><div class="info"><h3 data-ru="Мыло для ухода" data-tj="Собуни нигоҳубинӣ">Мыло для ухода</h3><p data-ru="Добавьте описание, вес и бренд товара." data-tj="Тавсиф, вазн ва бренди маҳсулотро илова кунед.">Добавьте описание, вес и бренд товара.</p><div class="price-row"><span class="price">Цена: уточнить</span><button class="small" onclick="addToCart('Мыло для ухода')" data-ru="В корзину" data-tj="Ба сабад">В корзину</button></div></div></article>
+    </div>
+  </section>
+  <section class="wrap" id="about"><div class="note"><strong>KoreaBeauty.tj</strong> — <span data-ru="магазин косметики и средств ухода. Здесь будут размещены ваши реальные товары, фотографии, описания и цены." data-tj="мағозаи косметика ва маҳсулоти нигоҳубин. Дар ин ҷо молҳо, аксҳо, тавсиф ва нархҳои воқеии шумо ҷойгир карда мешаванд.">магазин косметики и средств ухода. Здесь будут размещены ваши реальные товары, фотографии, описания и цены.</span></div></section>
+  <section class="wrap" id="delivery"><h2 data-ru="Доставка по Таджикистану" data-tj="Расонидан дар Тоҷикистон">Доставка по Таджикистану</h2><p class="sub" data-ru="Условия, сроки и стоимость доставки добавьте перед запуском продаж." data-tj="Шартҳо, муҳлат ва арзиши расониданро пеш аз оғози фурӯш илова кунед.">Условия, сроки и стоимость доставки добавьте перед запуском продаж.</p></section>
+</main>
+<footer><div class="wrap"><strong>KoreaBeauty.tj</strong><p data-ru="Контакты и WhatsApp будут добавлены позже." data-tj="Рақами тамос ва WhatsApp баъдтар илова карда мешаванд.">Контакты и WhatsApp будут добавлены позже.</p><small>© <span id="year"></span> KoreaBeauty.tj</small></div></footer>
+<button class="cartbar" onclick="showCart()" id="cartBtn">🛒 Корзина (0)</button>
+<script>
+let lang='ru',cart=[];
+function toggleLang(){lang=lang==='ru'?'tj':'ru';document.documentElement.lang=lang;document.querySelectorAll('[data-'+lang+']').forEach(el=>el.textContent=el.getAttribute('data-'+lang));document.getElementById('langBtn').textContent=lang==='ru'?'Тоҷикӣ':'Русский';document.getElementById('cartBtn').textContent=(lang==='ru'?'🛒 Корзина (':'🛒 Сабад (')+cart.length+')';}
+function addToCart(name){cart.push(name);document.getElementById('cartBtn').textContent=(lang==='ru'?'🛒 Корзина (':'🛒 Сабад (')+cart.length+')';alert(lang==='ru'?'Товар добавлен в корзину. Для оформления заказа добавьте свой WhatsApp позже.':'Маҳсулот ба сабад илова шуд. Барои фармоиш рақами WhatsApp-ро баъдтар илова кунед.');}
+function showCart(){alert(cart.length?cart.join('\\n'):(lang==='ru'?'Корзина пока пуста.':'Сабад ҳоло холӣ аст.'));}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
