@@ -3,217 +3,262 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KoreaBeauty.tj | Luxury Beauty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KoreaBeauty.tj — Корейская косметика</title>
 <style>
 :root {
-  --gold:#bd9b58;
-  --pink:#f3dce2;
-  --cream:#fffaf3;
-  --black:#191512;
+  --pink: #f8dce7;
+  --pink-dark: #d98aa8;
+  --gold: #bd9650;
+  --cream: #fffaf7;
+  --text: #49343d;
 }
-* {box-sizing:border-box}
+* { box-sizing: border-box; }
 body {
- margin:0;
- font-family:Georgia,serif;
- background:var(--cream);
- color:var(--black);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
 }
 header {
- background:#fff;
- padding:20px 14px;
- text-align:center;
- border-bottom:1px solid var(--gold);
+  background: linear-gradient(135deg, #f8dce7, #fff4e7);
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 2px solid var(--gold);
 }
 .logo {
- font-size:27px;
- font-weight:bold;
- letter-spacing:2px;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #9b6c37;
+  margin: 0;
 }
-.logo span {color:var(--gold)}
-nav {margin-top:17px}
+header p { margin: 10px 0 0; }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px;
+  background: white;
+}
 nav a {
- color:#28201a;
- text-decoration:none;
- margin:0 8px;
- font-size:12px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+}
+.lang {
+  border: 1px solid var(--gold);
+  background: white;
+  border-radius: 20px;
+  padding: 7px 13px;
+  cursor: pointer;
 }
 .hero {
- background:linear-gradient(120deg,#1c1715,#45332b);
- color:white;
- padding:65px 25px;
- text-align:center;
+  text-align: center;
+  padding: 45px 18px;
+  background: #fff0f5;
 }
-.hero h1 {
- font-size:39px;
- font-weight:normal;
- color:#e5c78e;
+.hero h2 {
+  color: #a66d48;
+  font-family: Georgia, serif;
+  font-size: 29px;
 }
-.hero p {line-height:1.8;color:#eee}
-.btn {
- display:inline-block;
- padding:13px 24px;
- background:var(--gold);
- color:white;
- text-decoration:none;
- margin-top:15px;
+.hero p { line-height: 1.6; }
+.section {
+  padding: 30px 16px;
+  max-width: 1100px;
+  margin: auto;
 }
-section {padding:40px 18px}
-h2 {
- text-align:center;
- font-size:31px;
- font-weight:normal;
-}
-.subtitle {
- text-align:center;
- color:#887c70;
+.section h2 {
+  text-align: center;
+  color: #a4773d;
+  font-family: Georgia, serif;
+  margin-bottom: 25px;
 }
 .products {
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:13px;
- margin-top:25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
 }
 .product {
- background:white;
- border:1px solid #eadfcf;
- padding:14px 10px;
- text-align:center;
+  background: white;
+  border: 1px solid #ead4bd;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 18px;
+  box-shadow: 0 4px 14px #0000000b;
 }
-.product .photo {
- height:125px;
- background:linear-gradient(135deg,#f7e9e5,#fff8ed);
- display:flex;
- align-items:center;
- justify-content:center;
- color:#bd9b58;
- font-size:35px;
+.product-image {
+  height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fce8ef, #fff5e9);
+  font-size: 55px;
 }
-.product h3 {font-size:17px}
+.product h3 { padding: 0 10px; min-height: 42px; }
 .price {
- color:#a6813e;
- font-size:19px;
- font-weight:bold;
+  color: #a4773d;
+  font-weight: bold;
+  font-size: 21px;
 }
-.order {
- display:block;
- background:#211b17;
- color:#fff;
- padding:12px 5px;
- text-decoration:none;
- font-size:13px;
- margin-top:12px;
+.buy {
+  display: inline-block;
+  background: #c89b57;
+  color: white;
+  padding: 11px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 8px;
 }
-.about {
- background:#f4e5e5;
- text-align:center;
- line-height:1.9;
+.buy:hover { background: #a77a3c; }
+.info {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 22px;
+  line-height: 1.8;
+  text-align: center;
 }
 footer {
- background:#1b1714;
- color:white;
- text-align:center;
- padding:35px 15px;
- line-height:2;
+  text-align: center;
+  background: #f4dce5;
+  padding: 25px 15px;
+  margin-top: 30px;
 }
-footer a {color:#e5c78e}
+footer a { color: #754b35; }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">KOREA<span>BEAUTY</span>.TJ</div>
-<nav>
-<a href="#catalog">КАТАЛОГ</a>
-<a href="#about">О БУТИКЕ</a>
-<a href="#contacts">КОНТАКТЫ</a>
-</nav>
+  <h1 class="logo">KoreaBeauty.tj</h1>
+  <p data-ru="Корейская красота и уход с любовью 🌸"
+     data-tj="Зебоӣ ва нигоҳубини кореягӣ бо муҳаббат 🌸">
+     Корейская красота и уход с любовью 🌸
+  </p>
 </header>
 
-<div class="hero">
-<p>BEAUTY BOUTIQUE • ТАДЖИКИСТАН</p>
-<h1>Искусство ухода. Эстетика красоты.</h1>
-<p>Откройте мир корейской косметики и изысканного ухода.</p>
-<a class="btn" href="#catalog">ОТКРЫТЬ КАТАЛОГ</a>
-</div>
+<nav>
+  <a href="#home" data-ru="Главная" data-tj="Асосӣ">Главная</a>
+  <a href="#products" data-ru="Товары" data-tj="Молҳо">Товары</a>
+  <a href="#delivery" data-ru="Доставка" data-tj="Расонидан">Доставка</a>
+  <a href="#contacts" data-ru="Контакты" data-tj="Тамос">Контакты</a>
+  <button class="lang" onclick="setLanguage('ru')">RU</button>
+  <button class="lang" onclick="setLanguage('tj')">TJ</button>
+</nav>
 
-<section id="catalog">
-<h2>Избранное</h2>
-<p class="subtitle">Красота начинается с правильного ухода</p>
-<div class="products">
-
-<div class="product">
-<div class="photo">✧</div>
-<h3>Abib Heartleaf SPF50+</h3>
-<div class="price">90 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">✿</div>
-<h3>Anua Peach 77+</h3>
-<div class="price">160 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">♡</div>
-<h3>Anua Niacinamide Serum</h3>
-<div class="price">120 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">✧</div>
-<h3>Зубная паста</h3>
-<div class="price">28 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">🌸</div>
-<h3>Мыло Fengmila 248 г</h3>
-<div class="price">13 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">🌸</div>
-<h3>Мыло Fengmila 200 г</h3>
-<div class="price">10 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-<div class="product">
-<div class="photo">🌸</div>
-<h3>Мыло Fengmila 150 г</h3>
-<div class="price">8 сомони</div>
-<a class="order" href="https://wa.me/992787272111">ЗАКАЗАТЬ</a>
-</div>
-
-</div>
+<section class="hero" id="home">
+  <h2 data-ru="Открой свою красоту вместе с нами"
+      data-tj="Зебоии худро бо мо кашф намо">
+      Открой свою красоту вместе с нами
+  </h2>
+  <p data-ru="Оригинальная корейская косметика, уход за лицом, шампуни, мыло и товары гигиены."
+     data-tj="Косметикаи кореягӣ, нигоҳубини рӯй, шампун, собун ва маҳсулоти гигиенӣ.">
+     Оригинальная корейская косметика, уход за лицом, шампуни, мыло и товары гигиены.
+  </p>
+  <a class="buy" href="#products" data-ru="Посмотреть товары" data-tj="Дидани молҳо">Посмотреть товары</a>
 </section>
 
-<section class="about" id="about">
-<h2>О нашем бутике</h2>
-<p>KoreaBeauty.tj — пространство красоты, ухода и эстетики. Мы тщательно подбираем косметику для вашего ежедневного ритуала красоты.</p>
+<section class="section" id="products">
+  <h2 data-ru="Наши товары" data-tj="Молҳои мо">Наши товары</h2>
+
+  <div class="products">
+
+    <article class="product">
+      <div class="product-image">☀️</div>
+      <h3>ABIB SPF</h3>
+      <div class="price">90 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20ABIB%20SPF" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">🍑</div>
+      <h3>ANUA Peach 77+ Toner</h3>
+      <div class="price">160 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20ANUA%20Peach%20Toner" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">💧</div>
+      <h3 data-ru="Сыворотка Anua" data-tj="Серуми Anua">Сыворотка Anua</h3>
+      <div class="price">120 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20сыворотку%20Anua" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">🧼</div>
+      <h3 data-ru="Мыло 248 г" data-tj="Собун 248 г">Мыло 248 г</h3>
+      <div class="price">13 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20мыло%20248%20г" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">🧼</div>
+      <h3 data-ru="Мыло 200 г" data-tj="Собун 200 г">Мыло 200 г</h3>
+      <div class="price">10 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20мыло%20200%20г" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">🧼</div>
+      <h3 data-ru="Мыло 150 г" data-tj="Собун 150 г">Мыло 150 г</h3>
+      <div class="price">8 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20мыло%20150%20г" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+    <article class="product">
+      <div class="product-image">🪥</div>
+      <h3 data-ru="Зубная паста" data-tj="Хамираи дандон">Зубная паста</h3>
+      <div class="price">28 сомони</div>
+      <a class="buy" href="https://wa.me/992787272111?text=Здравствуйте!%20Хочу%20заказать%20зубную%20пасту" data-ru="Заказать" data-tj="Фармоиш">Заказать</a>
+    </article>
+
+  </div>
 </section>
 
-<section id="contacts">
-<h2>Связаться с нами</h2>
-<p class="subtitle">Будем рады вашим заказам!</p>
-<p style="text-align:center">📍 Истаравшан, Таджикистан</p>
-<p style="text-align:center">📱 WhatsApp: 992787272111</p>
-<p style="text-align:center">
-<a class="btn" href="https://wa.me/992787272111">НАПИСАТЬ В WHATSAPP</a>
-</p>
+<section class="section" id="delivery">
+  <h2 data-ru="Доставка и самовывоз" data-tj="Расонидан ва худгирифт">Доставка и самовывоз</h2>
+  <div class="info">
+    <p data-ru="📦 Доставка по всему Таджикистану."
+       data-tj="📦 Расонидан ба тамоми Тоҷикистон.">📦 Доставка по всему Таджикистану.</p>
+    <p data-ru="📍 Самовывоз: Истаравшан, Таджикистан."
+       data-tj="📍 Худгирӣ: Истаравшан, Тоҷикистон.">📍 Самовывоз: Истаравшан, Таджикистан.</p>
+    <p data-ru="Условия и стоимость доставки уточняйте в WhatsApp."
+       data-tj="Шарт ва нархи расониданро дар WhatsApp пурсед.">Условия и стоимость доставки уточняйте в WhatsApp.</p>
+  </div>
+</section>
+
+<section class="section" id="contacts">
+  <h2 data-ru="Свяжитесь с нами" data-tj="Бо мо дар тамос шавед">Свяжитесь с нами</h2>
+  <div class="info">
+    <p>📍 Истаравшан, Таджикистан</p>
+    <p>📱 WhatsApp: +992 787 272 111</p>
+    <a class="buy" href="https://wa.me/992787272111"
+       data-ru="Написать в WhatsApp" data-tj="Ба WhatsApp нависед">
+       Написать в WhatsApp
+    </a>
+  </div>
 </section>
 
 <footer>
-KOREABEAUTY.TJ<br>
-BEAUTY • CARE • ELEGANCE<br>
-Истаравшан, Таджикистан
+  <strong>KoreaBeauty.tj</strong>
+  <p data-ru="Красота начинается с заботы о себе 💗"
+     data-tj="Зебоӣ аз ғамхорӣ ба худ оғоз мешавад 💗">
+     Красота начинается с заботы о себе 💗
+  </p>
+  <small>© 2026 KoreaBeauty.tj</small>
 </footer>
+
+<script>
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-' + lang + ']').forEach(function(el) {
+    el.textContent = el.getAttribute('data-' + lang);
+  });
+}
+</script>
 
 </body>
 </html>
